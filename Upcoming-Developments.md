@@ -2,7 +2,7 @@ I will dynamically update this page with features I am planning to add / current
 
 _Currently Working On_
 
-* Creating the removeDecklist function which should remove a decklist from the textfile based on its name.
+Deciding what to do next!
 
 _Future Plans_
 
