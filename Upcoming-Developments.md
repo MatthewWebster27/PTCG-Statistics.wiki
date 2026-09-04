@@ -2,7 +2,6 @@ I will dynamically update this page with features I am planning to add / current
 
 _Currently Working On_
 
-* Updating the addDecklist function, making sure it only adds the decklist if its name is unique (making use of the helper function isNameUnique).
 * Creating the removeDecklist function which should remove a decklist from the textfile based on its name.
 
 _Future Plans_
